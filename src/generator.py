@@ -9,3 +9,4 @@ class ImageGenerator:
         resp = requests.post("http://localhost:7860/sdapi/v1/txt2img",
             json={"prompt": prompt, "steps": steps})
         return base64.b64decode(resp.json()["images"][0])
+add inpainting support
